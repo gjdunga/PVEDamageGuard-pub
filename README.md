@@ -1,6 +1,6 @@
 # PVE Damage Guard
 
-**Version:** 3.0.3 · **License:** GPL-3.0 · **Compatibility:** Oxide / uMod and Carbon
+**Version:** 3.0.4 · **License:** GPL-3.0 · **Compatibility:** Oxide / uMod and Carbon
 
 A future-proof Rust PVE damage classifier, per-attacker damage scaler, and reflect-as-a-service for Oxide / uMod. Designed to live alongside [TruePVE](https://umod.org/plugins/true-pve) as a companion plugin rather than replace it.
 
@@ -61,7 +61,7 @@ Other reference docs: [configuration.md](docs/configuration.md), [commands.md](d
 
 ## Status
 
-**v3.0.3 — stable, free GPL-3.0 release.** The plugin is feature-complete and offered as a free Codefling listing when published. It is not listed on uMod because it uses Reflection helpers for compatibility; the standard allows that for Codefling-only plugins. Same-week patches every monthly forced wipe. API and config contract stable.
+**v3.0.4 — stable, free GPL-3.0 release.** The plugin is feature-complete and offered as a free Codefling listing when published. It is not listed on uMod because it uses Reflection helpers for compatibility; the standard allows that for Codefling-only plugins. Same-week patches every monthly forced wipe. API and config contract stable.
 
 See [INSTALL.md](INSTALL.md) for setup, [SUPPORT.md](SUPPORT.md) for help channels, [docs/comparison.md](docs/comparison.md) for how it stacks up vs alternatives.
 

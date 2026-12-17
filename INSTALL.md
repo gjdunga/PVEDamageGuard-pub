@@ -1,6 +1,6 @@
 # Installation and Configuration Guide
 
-**Version:** 3.0.3
+**Version:** 3.0.4
 
 This is the comprehensive install + configure document for PVEDamageGuard. If you just want the three-command quick install, jump to [Quick start](#quick-start). If you're migrating from Damage Control, jump to [Migrating from Damage Control](#migrating-from-damage-control). Otherwise read top to bottom.
 
@@ -128,7 +128,7 @@ You should see output similar to:
 
 ```
 [INFO] [PVE Damage Guard] Self-test: 11/11 checks passed.
-[INFO] [PVE Damage Guard] PVE Damage Guard v3.0.3 loaded. Reflect=True, NPC->Structure default=0.50x, Features: TOD=False, VictimSub=False, BuildingGrade=False, PerAttackerStruct=False, RuleMatrix=False, Logging=None, YieldToTruePVE=False
+[INFO] [PVE Damage Guard] PVE Damage Guard v3.0.4 loaded. Reflect=True, NPC->Structure default=0.50x, Features: TOD=False, VictimSub=False, BuildingGrade=False, PerAttackerStruct=False, RuleMatrix=False, Logging=None, YieldToTruePVE=False
 ```
 
 If you see warnings or errors, jump to [Troubleshooting](#troubleshooting).
@@ -169,7 +169,7 @@ After install, run these in order:
 ```
 oxide.plugins
 ```
-You should see `PVE Damage Guard (3.0.3) by Gabriel Dungan (DunganSoft Technologies)` (or your version).
+You should see `PVE Damage Guard (3.0.4) by Gabriel Dungan (DunganSoft Technologies)` (or your version).
 
 ```
 /pdg

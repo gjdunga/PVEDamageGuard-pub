@@ -2,10 +2,9 @@
 
 All notable changes to PVEDamageGuard are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning is [SemVer](https://semver.org/).
 
-## [3.0.3] - 2026-12-17
-
+## [3.0.4] - 2026-12-17
 ### Changed
-- Maintenance release: refreshed the build and release tooling and verified compatibility against the latest Oxide and Carbon upstream references. No gameplay, configuration, or API changes.
+- Codefling/standard maintenance release: aligned documentation, licensing, install text, 8-locale listing, dependency notes, source documentation, and release checks with the DunganSoft Plugin Standard. Refreshed build tooling and verified compatibility against the latest Oxide and Carbon upstream references. No gameplay, configuration, or API changes.
 
 ## [3.0.2] - 2026-11-27
 
